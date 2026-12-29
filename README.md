@@ -27,6 +27,8 @@ curl -s -X POST localhost:8080/transfers \
 
 Send the last request twice: the second call returns the same transfer and the balance only changes once. Reuse the key with a different amount and you get `409`. Watch `docker compose logs notification-service` for the notification.
 
+API docs (Swagger UI): http://localhost:8080/swagger-ui.html
+
 Tests (no Docker needed): `mvn verify`.
 
 ## Design decisions
